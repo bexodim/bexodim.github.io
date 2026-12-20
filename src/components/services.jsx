@@ -1,13 +1,13 @@
 export function Services() {
   const services = [
     {
-      title: "ENABLING CREATIVE BUSINESSES",
+      title: "ENABLE CREATIVE BUSINESSES",
       description:
-        "Turn your creative passions into sustainable business plays that align with your goals.",
+        "Turn your creative passions into a sustainable business that align with your goals.",
       details: "pitch decks, financial models, go to market strategy",
     },
     {
-      title: "OPTIMIZING OPERATIONS",
+      title: "OPTIMIZE OPERATIONS",
       description:
         "Work smarter, not harder so you can focus on your most impactful work.",
       details: "process templates, tooling optimization, custom tooling",
@@ -27,17 +27,17 @@ export function Services() {
   ]
 
   return (
-    <section className="max-w-6xl mx-auto py-20 px-4">
-      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+    // <section className="max-w-6xl mx-auto py-5 md:py-10 px-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6 mx-20">
         {services.map((service) => (
-          <div key={service.title} className="space-y-4 text-[#3B432B]">
-            <h3 className="font-medium text-lg">{service.title}</h3>
-            <p className="">{service.description}</p>
-            <p className="text-sm italic">{service.details}</p>
+          <div key={service.title} className="space-y-3 md:space-y-4 text-[#3B432B] p-4">
+            <h3 className="font-semibold text-base md:text-xl text-center">{service.title}</h3>
+            <p className="text-sm md:text-base">{service.description}</p>
+            <p className="text-sm md:text-lg italic font-black">{service.details}</p>
           </div>
         ))}
       </div>
-    </section>
+    // </section>
   )
 }
 
